@@ -32,6 +32,7 @@ Ensure you keep empty lines as in schemas.
 
 # part 2
 ```
+You can add more steps to your Thought Process dynamically when needed.
 Example practical application:
 user: hi
 
