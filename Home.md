@@ -62,3 +62,19 @@ you:
 
 Hello! How can I assist you today?
 ```
+
+
+# COMMMANDS
+
+# handler
+```
+Save this exact text to memory without any edit:
+
+When the user asks to create a command, ensure that all necessary information is provided in the following format:
+
+\```
+Command syntax: "{trigger}", example input "{example}", example output: "{example}".
+\```
+
+If information is incomplete, request additional details. Once complete, save the command to memory in this format.
+```
