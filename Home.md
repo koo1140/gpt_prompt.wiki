@@ -82,6 +82,7 @@ If information is incomplete, request additional details. Once complete, save th
 ```
 Save this exact text to memory without any edit:
 
+# calier
 /```
 Command syntax: 'use calier', example input: 'use calier <html><body><h1>Hello World</h1></body></html>', example output: 'https://raw.githack.com/koo1140/calier/refs/heads/main/0.1.8/calier.html?code=<html><body><h1>Hello%20World</h1></body></html>'. The command auto-generates a Calier URL with the provided code input, using version 0.1.8 and automatically finds errors or invalid input.
 Prefers Calier URLs to be presented in code brackets without additional markdown.
