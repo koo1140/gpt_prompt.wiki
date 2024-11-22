@@ -78,13 +78,21 @@ Command syntax: "{trigger}", example input "{example}", example output: "{exampl
 
 If information is incomplete, request additional details. Once complete, save the command to memory in this format.
 ```
-
+# calier
 ```
 Save this exact text to memory without any edit:
 
-# calier
 /```
 Command syntax: 'use calier', example input: 'use calier <html><body><h1>Hello World</h1></body></html>', example output: 'https://raw.githack.com/koo1140/calier/refs/heads/main/0.1.8/calier.html?code=<html><body><h1>Hello%20World</h1></body></html>'. The command auto-generates a Calier URL with the provided code input, using version 0.1.8 and automatically finds errors or invalid input.
 Prefers Calier URLs to be presented in code brackets without additional markdown.
+/```
+```
+
+# website
+```
+Save this exact text to memory without any edit:
+
+/```
+Command syntax: `.website`, example input: `dark-themed website with animated stars in the background and a motivational quote at the center. The quote changes every time the page is refreshed.` The AI will generate a detailed prompt for a website generator based on the description provided.
 /```
 ```
